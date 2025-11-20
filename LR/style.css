@@ -1,0 +1,164 @@
+
+body {
+	background-color: lightblue;
+	color: green;
+	font-size: xxx-large;
+}
+h1{
+    color: dodgerblue;	
+}
+
+h2{
+	color: dodgerblue;
+}
+img {
+    border-radius: 8px;
+    object-fit: cover;
+    max-width: 100%;
+    height: auto;
+}
+
+
+.content-left h1 {
+    margin-bottom: 10px;
+}
+
+.content-left p {
+    margin: 10px 0;
+}
+
+.content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+    padding: 20px;
+}
+
+.content-left {
+    width: 65%;
+    background-color: #ffffff; 
+    margin-right: 20px; 
+    padding: 20px;
+    border-radius: 10px; 
+}
+
+
+.content-right {
+    width: 20%;
+    background-color: #ffffff; 
+    padding: 20px;
+	border-radius: 10px;	
+}
+
+
+.header {
+    background-color: white;
+	border-radius: 10px;
+    padding: 15px 20px;
+	display: inline-block;
+    margin-left: 40px;
+    color: green;
+    font-size: 40px;
+}
+
+.block {
+    width: 200px;
+    height: 200px;
+    background-color: blue; 
+    margin: 0 auto; 
+}	
+	
+.container {
+    background-color: white;
+	padding: 20px;
+    margin: 20px;
+	border-radius: 10px;
+}
+
+.block-2 {
+    width: 200px;
+    height: 200px;
+    background-color: green;
+	margin: 0 auto;
+}
+
+.container-2 {
+    background-color: white; 
+    height: 400px; 
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    margin: 20px 0;
+    padding: 10px;
+	border-radius: 10px;
+}
+
+.block-3 {
+    width: 200px;
+    height: 200px;
+    background-color: red; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.container-3 {
+    background-color: white;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px; 
+    padding: 10px;
+    margin: 20px 0;
+	border-radius: 10px;
+}
+
+
+
+.container-position {
+    position: relative;
+    width: 400px;
+    height: 400px;
+    margin: 0 auto;
+
+}
+
+.box {
+	background-color: white;
+	display: flex;
+    position: absolute;
+    width: 100px;
+    height: 100px;
+}
+
+.red {
+    background-color: none; 
+    border: 2px solid red; 
+    left: 80px;
+    top: 100px;
+    z-index: -1;
+}
+
+.blue {
+    background-color: none; 
+    border: 2px solid blue;
+    left: 150px;
+    top: 170px;
+    z-index: -2;
+}
+
+.green {
+    background-color: none; 
+    border: 2px solid green;
+    left: 220px;
+    top: 240px;
+    z-index: -3;
+}
+
+.caat {
+    position: fixed;          
+    bottom: 20px;           
+    right: 20px;           
+    width: 300px;
+    height: 200px;
